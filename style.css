@@ -1,0 +1,197 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Young+Serif&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Outfit", sans-serif;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    overflow: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: hsl(330, 100%, 98%);
+    padding: 50px 0;
+
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 320px;
+    padding: 20px;
+    background-color:  hsl(0, 0%, 100%);
+    border-radius: 10px;
+    box-shadow: 5px 5px 10px  hsla(0, 0%, 100%, 0.644);
+}
+
+.card img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.card h1 {
+   font-size: 24px;
+    margin: 10px  0;
+    margin-right: auto;
+    font-family: "Young Serif", serif;
+}
+
+.card p {
+    font-size: 14px;
+}
+
+.card .preparation {
+    margin: 10px 0;
+    padding: 20px;
+    border-radius: 6px;
+    background-color: hsl(330, 100%, 98%);
+}
+
+.card .preparation h4 {
+    margin-bottom: 10px;
+    color:  hsl(332, 51%, 32%);
+}
+.card .preparation ul {
+    margin-left: 25px;
+}
+
+.card .preparation li {
+    font-size: 14px;
+    margin: 7px 0;
+    padding-left: 10px;
+}
+
+.card .preparation li::marker {
+    color: hsl(332, 51%, 32%);
+}
+
+.card .preparation li span {
+    font-weight: 600;
+}
+
+.card .ingredients {
+    margin: 10px 0;
+    border-bottom: 1px solid hsla(32, 10%, 34%, 0.329);
+}
+
+.card .ingredients h4 {
+    margin-bottom: 10px;
+    color: hsl(14, 45%, 36%);
+    font-size: 27px;
+    font-family: "Young Serif", serif;
+}
+.card .ingredients ul {
+    margin-left: 25px;
+    padding-bottom: 20px;
+}
+
+.card .ingredients li {
+    font-size: 14px;
+    margin: 7px 0;
+    padding-left: 10px;
+}
+
+.card .ingredients li::marker {
+    color: hsl(14, 45%, 36%);
+   
+}
+
+.card .instructions {
+    margin: 10px 0;
+    border-bottom: 1px solid hsla(32, 10%, 34%, 0.329);
+}
+
+.card .instructions h4 {
+    margin-bottom: 10px;
+    color: hsl(14, 45%, 36%);
+    font-size: 27px;
+    font-family: "Young Serif", serif;
+}
+.card .instructions ol {
+    margin-left: 25px;
+    padding-bottom: 20px;
+}
+
+.card .instructions li {
+    font-size: 14px;
+    margin: 10px 0;
+    padding-left: 10px;
+}
+
+.card .instructions li span {
+    font-weight: 600;
+}
+
+.card .instructions li::marker {
+    color: hsl(14, 45%, 36%);
+}
+
+.table {
+    margin: 20px 0;
+}
+
+.table h4 {
+    margin-bottom: 10px;
+    color: hsl(14, 45%, 36%);
+    font-size: 27px;
+    font-family: "Young Serif", serif;
+}
+
+.table p {
+    margin-bottom: 10px;
+}
+
+.table table {
+    margin: 15px 0;
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table table td {
+    padding: 10px;
+    border-bottom: 1px solid hsla(32, 10%, 34%, 0.37);
+}
+
+.table table tr:last-child td {
+    border-bottom: 0;
+}
+
+.table table td span {
+    color: hsl(14, 45%, 36%);
+    font-weight: 600;
+}
+
+@media (max-width:560px) {
+    body {
+        padding: 0px;
+        padding-bottom: 20px;
+        overflow-x: hidden;
+    }
+
+    .card {
+        width: 100%;
+        padding: 0;
+        margin: 0;
+    }
+
+    .card img {
+        border-radius: 0;
+    }
+
+    .card .full-page {
+        padding: 20px 30px;
+    }
+
+    .card .preparation {
+        margin: 20px 20px;
+    }
+}
